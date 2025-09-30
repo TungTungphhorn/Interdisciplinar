@@ -1,20 +1,23 @@
 # Interdisciplinar
 
-# Expedição Interdisciplinar: Japão
+# Expedição Interdisciplinar: China
 
-## Informações do Projeto
+## 📋 Sobre o Projeto
 
-**Nome do Aluno:** [Seu Nome Completo]
+Site estático desenvolvido como parte da avaliação da unidade curricular "Publicar Aplicações Web". O projeto apresenta uma expedição interdisciplinar sobre a China, integrando conteúdos de 12 diferentes áreas do conhecimento em uma análise abrangente desta civilização milenar.
 
-**Unidade Curricular:** PUBLICAR APLICAÇÕES WEB
+**🎯 Objetivo:** Demonstrar a integração de conhecimentos multidisciplinares através do estudo aprofundado da China, abordando aspectos geográficos, históricos, culturais, econômicos e tecnológicos.
 
-**Descrição:** Site estático desenvolvido como parte da avaliação da unidade curricular "Publicar Aplicações Web". O projeto apresenta uma expedição interdisciplinar sobre o Japão, integrando conteúdos de diferentes áreas do conhecimento.
+## 👨‍🎓 Informações do Aluno
 
-## Tecnologias Utilizadas
+**Nome Completo:** [Seu Nome Completo]  
+**Unidade Curricular:** PUBLICAR APLICAÇÕES WEB  
+**Instituição:** [Nome da Instituição]  
+**Data de Desenvolvimento:** [Data]
 
-- HTML5
-- CSS3
-- JavaScript (básico para funcionalidades de interação)
-- GitHub Pages (para publicação)
+## 🛠 Tecnologias Utilizadas
 
-## Estrutura do Projeto
+- **HTML5** - Estruturação do conteúdo
+- **CSS3** - Estilização e design responsivo
+- **JavaScript** - Interatividade e funcionalidades
+- **GitHub Pages** - Hospedagem e publicação
