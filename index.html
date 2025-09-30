@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expedição Interdisciplinar: China - Civilização Milenar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset e estilos base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary-red: #de2910;
+            --dark-red: #bb1e10;
+            --gold: #ffde00;
+            --light-gold: #fff9c4;
+            --text-dark: #2c3e50;
+            --text-light: #7f8c8d;
+            --bg-light: #f8f9fa;
+            --china-red: #ee1c25;
+            --china-gold: #ff0;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+            --dragon-green: #0a5c36;
+            --imperial-yellow: #ffd700;
+        }
+        
+        body {
+            font-family: 'Roboto', 'Noto Sans SC', sans-serif;
+            line-height: 1.7;
+            color: var(--text-dark);
+            background: linear-gradient(135deg, #f5f7fa 0%, #e3e8f0 100%);
+            min-height: 100vh;
+        }
+        
+        /* Cabeçalho e navegação - EFEITO HOVER SIMPLIFICADO */
+        header {
+            background: linear-gradient(135deg, var(--primary-red) 0%, var(--dark-red) 100%);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow);
+            backdrop-filter: blur(10px);
+        }
+        
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .logo-icon {
+            font-size: 2.5rem;
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .logo h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+        }
+        
+        /* EFEITO HOVER SIMPLIFICADO - apenas mudança de cor de fundo */
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            transition: var(--transition);
+            background: transparent;
+        }
+        
+        nav a:hover {
+            background: rgba(255, 255, 255, 0.15);
+        }
+        
+        /* Conteúdo principal */
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+        
+        .hero {
+            text-align: center;
+            padding: 4rem 2rem;
+            background: linear-gradient(rgba(222, 41, 16, 0.9), rgba(187, 30, 16, 0.9));
+            background-size: cover;
+            background-position: center;
+            color: white;
+            border-radius: 15px;
+            margin-bottom: 3rem;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+            position: relative;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            opacity: 0.95;
+            position: relative;
+        }
+        
+        section {
+            background: white;
+            border-radius: 15px;
+            padding: 3rem;
+            margin-bottom: 2.5rem;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border-left: 5px solid var(--primary-red);
+            position: relative;
+        }
+        
+        section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary-red), var(--gold), var(--primary-red));
+        }
+        
+        section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        h2 {
+            color: var(--primary-red);
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 3px solid var(--bg-light);
+            font-size: 2.2rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        h2::before {
+            font-size: 2rem;
+        }
+        
+        h3 {
+            color: var(--dark-red);
+            margin: 2rem 0 1rem;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+        
+        p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+        
+        /* Imagens */
+        .image-container {
+            margin: 2.5rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+        }
+        
+        .image-placeholder {
+            width: 100%;
+            height: 400px;
+            background: linear-gradient(45deg, var(--bg-light) 25%, transparent 25%), 
+                        linear-gradient(-45deg, var(--bg-light) 25%, transparent 25%), 
+                        linear-gradient(45deg, transparent 75%, var(--bg-light) 75%), 
+                        linear-gradient(-45deg, transparent 75%, var(--bg-light) 75%);
+            background-size: 20px 20px;
+            background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: var(--text-light);
+            font-size: 1.2rem;
+        }
+        
+        .image-placeholder.great-wall {
+            background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%);
+            color: white;
+        }
+        
+        .image-placeholder.forbidden-city {
+            background: linear-gradient(135deg, #B22222 0%, #8B0000 100%);
+            color: white;
+        }
+        
+        .image-placeholder.terracotta {
+            background: linear-gradient(135deg, #CD853F 0%, #8B4513 100%);
+            color: white;
+        }
+        
+        .image-placeholder.modern-china {
+            background: linear-gradient(135deg, #1E90FF 0%, #00008B 100%);
+            color: white;
+        }
+        
+        .image-placeholder.nature {
+            background: linear-gradient(135deg, #228B22 0%, #006400 100%);
+            color: white;
+        }
+        
+        .image-placeholder .icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            opacity: 0.9;
+        }
+        
+        .image-caption {
+            font-style: italic;
+            color: var(--text-light);
+            margin-top: 1rem;
+            font-size: 0.95rem;
+            padding: 0 1rem;
+        }
+        
+        /* Grid para seções com múltiplos elementos */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .card {
+            background: linear-gradient(135deg, white 0%, var(--bg-light) 100%);
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border-top: 4px solid var(--primary-red);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-red), var(--gold));
+        }
+        
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .card h4 {
+            color: var(--dark-red);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+        
+        /* Tabelas e listas */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+            box-shadow: var(--shadow);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        th, td {
+            padding: 1.2rem 1rem;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        th {
+            background: linear-gradient(135deg, var(--primary-red) 0%, var(--dark-red) 100%);
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        tr:nth-child(even) {
+            background-color: var(--bg-light);
+        }
+        
+        tr:hover {
+            background-color: #ffeaa7;
+        }
+        
+        ul, ol {
+            margin-left: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        li {
+            margin-bottom: 0.8rem;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+        
+        li::before {
+            content: '🇨🇳';
+            position: absolute;
+            left: 0;
+        }
+        
+        /* Links externos */
+        .external-link {
+            color: var(--primary-red);
+            text-decoration: none;
+            font-weight: 600;
+            padding: 0.3rem 0.6rem;
+            border-radius: 5px;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .external-link:hover {
+            background-color: var(--primary-red);
+            color: white;
+            transform: translateX(5px);
+        }
+        
+        /* Rodapé */
+        footer {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            text-align: center;
+            padding: 3rem 2rem;
+            margin-top: 4rem;
+        }
+        
+        footer p {
+            margin-bottom: 1rem;
+            opacity: 0.9;
+        }
+        
+        .credits {
+            font-size: 0.9rem;
+            color: #bdc3c7;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+        
+        /* Botão de voltar ao topo */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: linear-gradient(135deg, var(--primary-red) 0%, var(--dark-red) 100%);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            opacity: 0;
+            transition: var(--transition);
+            transform: translateY(20px);
+            font-size: 1.5rem;
+            z-index: 1000;
+        }
+        
+        .back-to-top.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .back-to-top:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+        }
+        
+        /* Animações de entrada */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Elementos especiais */
+        .dynasty-timeline {
+            display: flex;
+            overflow-x: auto;
+            gap: 1rem;
+            padding: 1rem 0;
+            margin: 2rem 0;
+            scrollbar-width: thin;
+        }
+        
+        .dynasty-card {
+            min-width: 200px;
+            background: linear-gradient(135deg, var(--primary-red) 0%, var(--dark-red) 100%);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+            transition: var(--transition);
+        }
+        
+        .dynasty-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .dynasty-card h4 {
+            color: var(--gold);
+            margin-bottom: 0.5rem;
+        }
+        
+        .stat-highlight {
+            background: linear-gradient(135deg, #ffeaa7 0%, var(--gold) 100%);
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            margin: 2rem 0;
+            border-left: 5px solid var(--primary-red);
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--primary-red);
+            display: block;
+        }
+        
+        .stat-label {
+            font-size: 1.2rem;
+            color: var(--text-dark);
+        }
+        
+        .philosophy-quote {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+            border-left: 5px solid var(--dragon-green);
+            font-style: italic;
+            position: relative;
+        }
+        
+        .philosophy-quote::before {
+            content: '"';
+            font-size: 4rem;
+            color: var(--primary-red);
+            position: absolute;
+            top: -10px;
+            left: 10px;
+            opacity: 0.3;
+        }
+        
+        .sports-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .sport-item {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: var(--transition);
+        }
+        
+        .sport-item:hover {
+            transform: translateY(-3px);
+        }
+        
+        .sport-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        /* Responsividade */
+        @media (max-width: 968px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 1.5rem;
+            }
+            
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 1rem;
+            }
+            
+            .hero h2 {
+                font-size: 2.5rem;
+            }
+            
+            section {
+                padding: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            main {
+                padding: 2rem 1rem;
+            }
+            
+            .hero {
+                padding: 3rem 1.5rem;
+            }
+            
+            .hero h2 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .grid {
+                grid-template-columns: 1fr;
+            }
+            
+            section {
+                padding: 1.5rem;
+            }
+            
+            .image-placeholder {
+                height: 300px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .logo h1 {
+                font-size: 1.4rem;
+            }
+            
+            nav ul {
+                gap: 0.5rem;
+            }
+            
+            nav a {
+                padding: 0.4rem 0.8rem;
+                font-size: 0.9rem;
+            }
+            
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+            
+            h2 {
+                font-size: 1.5rem;
+            }
+        }
+        
+        /* Melhorias de acessibilidade */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+        
+        /* Foco visível para acessibilidade */
+        a:focus, button:focus {
+            outline: 3px solid var(--gold);
+            outline-offset: 2px;
+        }
+        
+        /* Seções específicas */
+        .language-table {
+            width: 100%;
+            margin: 2rem 0;
+        }
+        
+        .language-table th {
+            background: var(--dragon-green);
+        }
+        
+        .economic-indicators {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        
+        .indicator {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+        
+        .indicator-value {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--primary-red);
+        }
+        
+        .tech-innovation {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+        }
+        
+        .culinary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .culinary-item {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+        }
+        
+        .innovation-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .innovation-item {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+            border-left: 4px solid var(--primary-red);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <span class="logo-icon">🐉</span>
+                <h1>Expedição Interdisciplinar: China</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#geografia">Geografia</a></li>
+                    <li><a href="#historia">História</a></li>
+                    <li><a href="#matematica">Matemática</a></li>
+                    <li><a href="#ciencias">Ciências</a></li>
+                    <li><a href="#artes">Artes</a></li>
+                    <li><a href="#ed-fisica">Educação Física</a></li>
+                    
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <h2>China: O Reino do Meio</h2>
+            <p>Uma jornada interdisciplinar através de 5.000 anos de civilização, cultura e inovação</p>
+            <div style="margin-top: 2rem;">
+                <span style="font-size: 3rem; display: block; margin-bottom: 1rem;">🇨🇳</span>
+                <p>Descobrindo as múltiplas dimensões desta civilização milenar</p>
+            </div>
+        </section>
+
+        <!-- Seção Início -->
+        <section id="inicio" class="fade-in">
+            <h2 style="--icon: '🏮'">China: O Reino do Meio</h2>
+            <p>A China, conhecida como "Zhongguo" (Reino do Meio), é uma das civilizações mais antigas do mundo, com uma história contínua de mais de 5.000 anos. Com uma população de aproximadamente 1,4 bilhão de habitantes, é o país mais populoso do mundo e a segunda maior economia global.</p>
+            
+            <p>Esta expedição interdisciplinar explorará diferentes aspectos da China, integrando conhecimentos de diversas áreas do saber para oferecer uma visão abrangente desta fascinante civilização. Dos antigos filósofos à vanguarda tecnológica, a China representa uma síntese única entre tradição milenar e modernidade acelerada.</p>
+            
+            <div class="stat-highlight">
+                <span class="stat-number">5.000+</span>
+                <span class="stat-label">Anos de Civilização Contínua</span>
+            </div>
+            
+            <div class="card" style="background: linear-gradient(135deg, #fff5f5 0%, #ffecec 100%); border-left: 5px solid var(--primary-red); padding: 2rem; border-radius: 10px; margin: 2rem 0;">
+                <h4 style="color: var(--dark-red); margin-bottom: 1rem;">🎯 Objetivo da Expedição</h4>
+                <p>Compreender como diferentes áreas do conhecimento se entrelaçam para formar uma visão completa da sociedade chinesa, analisando suas tradições milenares, transformações modernas e projeções futuras.</p>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Seção Geografia -->
+        <section id="geografia" class="fade-in">
+            <h2 style="--icon: '🗺️'">Geografia</h2>
+            <p>A China é o quarto maior país do mundo em área territorial, com aproximadamente 9,6 milhões de km². Sua vasta extensão abrange paisagens extremamente diversificadas, desde desertos áridos até montanhas majestosas e planícies férteis.</p>
+            
+            <h3>Características Físicas e Regiões</h3>
+            <p>O território chinês apresenta uma topografia complexa, com elevações que diminuem gradualmente do oeste para o leste. As principais características geográficas incluem o Planalto do Tibete (o "teto do mundo"), as planícies do Leste, e as bacias desérticas do Noroeste.</p>
+            
+            <h3>Clima e Biodiversidade</h3>
+            <p>A China possui grande variedade climática, desde o clima tropical no sul até o subártico no norte. Esta diversidade sustenta uma rica biodiversidade, com mais de 30.000 espécies de plantas e 6.400 espécies de vertebrados.</p>
+            
+            <div class="grid">
+                <div class="card">
+                    <h4>🌊 Rios Principais</h4>
+                    <p>Yangtzé (6.300 km), Amarelo (5.464 km) e Rio das Pérolas (2.400 km) são as principais artérias hidrográficas.</p>
+                </div>
+                <div class="card">
+                    <h4>🏜️ Desertos</h4>
+                    <p>Deserto de Gobi (1,3 milhão km²) e Taklamakan (337.000 km²) são os maiores desertos.</p>
+                </div>
+                <div class="card">
+                    <h4>🗻 Montanhas</h4>
+                    <p>Himalaia, Kunlun e Tian Shan abrigam alguns dos picos mais altos do mundo.</p>
+                </div>
+            </div>
+            
+            <p><a href="https://www.chinahighlights.com/travelguide/china-geography.htm" class="external-link" target="_blank">🗺️ Saiba mais sobre a geografia da China</a></p>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Seção História -->
+        <section id="historia" class="fade-in">
+            <h2 style="--icon: '📜'">História</h2>
+            <p>A história chinesa é uma das mais longas e complexas do mundo, caracterizada por períodos de unificação e fragmentação, inovações tecnológicas e ricas tradições culturais.</p>
+            
+            <h3>Dinastias Chinesas</h3>
+            <div class="dynasty-timeline">
+                <div class="dynasty-card">
+                    <h4>Xia</h4>
+                    <p>2070-1600 AEC</p>
+                    <small>Primeira dinastia lendária</small>
+                </div>
+                <div class="dynasty-card">
+                    <h4>Shang</h4>
+                    <p>1600-1046 AEC</p>
+                    <small>Escrita em ossos</small>
+                </div>
+                <div class="dynasty-card">
+                    <h4>Zhou</h4>
+                    <p>1046-256 AEC</p>
+                    <small>Período dos Reinos Combatentes</small>
+                </div>
+                <div class="dynasty-card">
+                    <h4>Qin</h4>
+                    <p>221-206 AEC</p>
+                    <small>Primeira unificação</small>
+                </div>
+                <div class="dynasty-card">
+                    <h4>Han</h4>
+                    <p>206 AEC-220 EC</p>
+                    <small>Rota da Seda</small>
+                </div>
+                <div class="dynasty-card">
+                    <h4>Tang</h4>
+                    <p>618-907</p>
+                    <small>Idade de Ouro</small>
+                </div>
+            </div>
+            
+            <h3>Marco Históricos Importantes</h3>
+            <table>
+                <tr>
+                    <th>Período</th>
+                    <th>Anos</th>
+                    <th>Contribuições e Eventos</th>
+                </tr>
+                <tr>
+                    <td>Era dos Três Reinos</td>
+                    <td>220-280</td>
+                    <td>Guerras civis, romance histórico</td>
+                </tr>
+                <tr>
+                    <td>Dinastia Tang</td>
+                    <td>618-907</td>
+                    <td>Idade de Ouro da poesia e arte</td>
+                </tr>
+                <tr>
+                    <td>Dinastia Song</td>
+                    <td>960-1279</td>
+                    <td>Invenção da pólvora, impressão</td>
+                </tr>
+                <tr>
+                    <td>Dinastia Yuan</td>
+                    <td>1271-1368</td>
+                    <td>Domínio mongol, Kublai Khan</td>
+                </tr>
+                <tr>
+                    <td>Dinastia Ming</td>
+                    <td>1368-1644</td>
+                    <td>Expedições de Zheng He, Porcelana</td>
+                </tr>
+                <tr>
+                    <td>Dinastia Qing</td>
+                    <td>1644-1912</td>
+                    <td>Expansão territorial, últimos imperadores</td>
+                </tr>
+            </table>
+            
+            <p><a href="https://www.chinahighlights.com/travelguide/china-history/" class="external-link" target="_blank">📚 Explore mais sobre a história da China</a></p>
+        </section>
+
+        <hr class="section-divider">
+
+
+        <!-- Seção Matemática -->
+        <section id="matematica" class="fade-in">
+            <h2 style="--icon: '📊'">Matemática</h2>
+            <h3>Dados Populacionais e Econômicos</h3>
+            
+            <div class="stat-highlight">
+                <span class="stat-number">1,412</span>
+                <span class="stat-label">Bilhões de Habitantes (2023)</span>
+            </div>
+            
+            <h3>Demografia Chinesa</h3>
+            <p>A China enfrenta desafios demográficos únicos, incluindo envelhecimento populacional e desequilíbrio de gênero resultante da política do filho único.</p>
+            
+            <table>
+                <tr>
+                    <th>Indicador</th>
+                    <th>Valor</th>
+                    <th>Ano</th>
+                </tr>
+                <tr>
+                    <td>População total</td>
+                    <td>1,412 bilhão</td>
+                    <td>2023</td>
+                </tr>
+                <tr>
+                    <td>Densidade populacional</td>
+                    <td>148 hab/km²</td>
+                    <td>2023</td>
+                </tr>
+                <tr>
+                    <td>População urbana</td>
+                    <td>64,7%</td>
+                    <td>2023</td>
+                </tr>
+                <tr>
+                    <td>Taxa de natalidade</td>
+                    <td>1,30 filhos por mulher</td>
+                    <td>2022</td>
+                </tr>
+                <tr>
+                    <td>Expectativa de vida</td>
+                    <td>77,3 anos</td>
+                    <td>2022</td>
+                </tr>
+            </table>
+            
+            <h3>Indicadores Econômicos</h3>
+            <p>A economia chinesa é a segunda maior do mundo, destacando-se na manufatura, tecnologia e comércio internacional.</p>
+            
+            <table>
+                <tr>
+                    <th>Indicador</th>
+                    <th>Valor</th>
+                    <th>Ano</th>
+                </tr>
+                <tr>
+                    <td>PIB (nominal)</td>
+                    <td>US$ 17,7 trilhões</td>
+                    <td>2023</td>
+                </tr>
+                <tr>
+                    <td>PIB per capita</td>
+                    <td>US$ 12.540</td>
+                    <td>2023</td>
+                </tr>
+                <tr>
+                    <td>Crescimento do PIB</td>
+                    <td>5,2%</td>
+                    <td>2023</td>
+                </tr>
+                <tr>
+                    <td>Taxa de desemprego</td>
+                    <td>5,2%</td>
+                    <td>2023</td>
+                </tr>
+                <tr>
+                    <td>Exportações</td>
+                    <td>US$ 3,7 trilhões</td>
+                    <td>2023</td>
+                </tr>
+            </table>
+            
+            <p><a href="https://data.stats.gov.cn/english/" class="external-link" target="_blank">📈 Acesse estatísticas oficiais da China</a></p>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Seção Ciências -->
+        <section id="ciencias" class="fade-in">
+            <h2 style="--icon: '🔬'">Ciências</h2>
+            <h3>Ecossistemas e Biodiversidade</h3>
+            <p>A China é um dos 17 países megadiversos do mundo, abrigando cerca de 10% de todas as espécies de plantas e 14% de todas as espécies de animais do planeta.</p>
+            
+            <div class="grid">
+                <div class="card">
+                    <h4>🐼 Pandas Gigantes</h4>
+                    <p>Símbolo nacional e espécie protegida, com cerca de 1.800 indivíduos vivendo em habitat natural.</p>
+                </div>
+                <div class="card">
+                    <h4>🌲 Florestas Temperadas</h4>
+                    <p>Florestas no sul da China abrigam espécies únicas como a salamandra gigante chinesa.</p>
+                </div>
+                <div class="card">
+                    <h4>🏞️ Reservas Naturais</h4>
+                    <p>Mais de 2.700 áreas protegidas cobrem aproximadamente 18% do território nacional.</p>
+                </div>
+            </div>
+            
+            <h3>Desafios Ambientais</h3>
+            <p>A rápida industrialização trouxe desafios significativos, mas a China tem investido pesadamente em energia renovável e conservação ambiental.</p>
+            
+            <ul>
+                <li><strong>Poluição do Ar:</strong> Investimentos massivos em energia limpa reduziram a poluição em 40% desde 2013</li>
+                <li><strong>Desertificação:</strong> Projeto "Grande Muralha Verde" plantou 66 bilhões de árvores desde 1978</li>
+                <li><strong>Energia Renovável:</strong> Líder mundial em capacidade de energia solar e eólica instalada</li>
+                <li><strong>Conservação:</strong> Programas de reintrodução de espécies ameaçadas como o panda e o tigre do sul da China</li>
+            </ul>
+            
+            <p><a href="https://english.mee.gov.cn/" class="external-link" target="_blank">🌍 Saiba mais sobre políticas ambientais chinesas</a></p>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Seção Artes -->
+        <section id="artes" class="fade-in">
+            <h2 style="--icon: '🎨'">Artes</h2>
+            <p>A arte chinesa reflete uma tradição milenar que valoriza harmonia, precisão e profundo significado simbólico, enquanto abraça formas contemporâneas de expressão.</p>
+            
+            <div class="grid">
+                <div class="card">
+                    <h4>🖌️ Caligrafia</h4>
+                    <p>Considerada a forma mais elevada de arte, combinando técnica, estética e expressão espiritual.</p>
+                </div>
+                <div class="card">
+                    <h4>🏺 Cerâmica e Porcelana</h4>
+                    <p>Tradição de mais de 3.000 anos, com técnicas refinadas durante as dinastias Tang e Song.</p>
+                </div>
+                <div class="card">
+                    <h4>🎨 Pintura Tradicional</h4>
+                    <p>Caracterizada pelo uso de tinta nanquim, pincéis e rolos de seda, com temas da natureza.</p>
+                </div>
+            </div>
+            
+            <h3>Artes Cênicas Tradicionais</h3>
+            <ul>
+                <li><strong>Ópera de Pequim:</strong> Combina música, vocalização, mímica, dança e acrobacia</li>
+                <li><strong>Teatro de Sombras:</strong> Arte milenar usando marionetes de couro contra telas iluminadas</li>
+                <li><strong>Dança do Dragão e Leão:</strong> Performances tradicionais em festivais e celebrações</li>
+                <li><strong>Música Tradicional:</strong> Instrumentos como guzheng, pipa e erhu</li>
+            </ul>
+            
+            <h3>Artes Contemporâneas</h3>
+            <p>A cena artística contemporânea chinesa combina influências tradicionais com linguagens visuais globais, com artistas como Ai Weiwei, Zhang Xiaogang e Yue Minjun alcançando reconhecimento internacional.</p>
+            
+            <p><a href="https://www.namoc.org/en/" class="external-link" target="_blank">🎨 Explore o museu nacional de arte da China</a></p>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Seção Educação Física -->
+        <section id="ed-fisica" class="fade-in">
+            <h2 style="--icon: '⚽'">Educação Física</h2>
+            <p>A China possui uma rica tradição de práticas físicas que combinam exercício, meditação e filosofia, além de esportes modernos de competição.</p>
+            
+            <h3>Artes Marciais Tradicionais</h3>
+            <div class="sports-grid">
+                <div class="sport-item">
+                    <div class="sport-icon">🥋</div>
+                    <h4>Kung Fu</h4>
+                    <p>Arte marcial milenar com centenas de estilos diferentes, incluindo Shaolin e Wudang.</p>
+                </div>
+                <div class="sport-item">
+                    <div class="sport-icon">🧘</div>
+                    <h4>Tai Chi Chuan</h4>
+                    <p>Prática que combina movimentos suaves, respiração e meditação para saúde e autodefesa.</p>
+                </div>
+                <div class="sport-item">
+                    <div class="sport-icon">🎯</div>
+                    <h4>Qigong</h4>
+                    <p>Sistema de exercícios de respiração e movimento para cultivar energia vital (Qi).</p>
+                </div>
+            </div>
+            
+            <h3>Esportes Populares Modernos</h3>
+            <ul>
+                <li><strong>Tênis de Mesa:</strong> Esporte nacional não oficial, com domínio mundial nas competições</li>
+                <li><strong>Badminton:</strong> Extremamente popular em nível recreativo e competitivo</li>
+                <li><strong>Basquete:</strong> Influenciado pela NBA, com grande popularidade entre os jovens</li>
+                <li><strong>Futebol:</strong> Em desenvolvimento, com investimentos significativos na formação</li>
+            </ul>
+            
+            <h3>Políticas de Educação Física</h3>
+            <p>O governo chinês implementa programas nacionais de exercício físico, incluindo:</p>
+            <ul>
+                <li>Exercícios matinais obrigatórios em escolas</li>
+                <li>Programas de calistenia para trabalhadores</li>
+                <li>Parques públicos equipados com aparelhos de exercício</li>
+                <li>Festivais esportivos anuais em comunidades</li>
+            </ul>
+            
+            <p><a href="https://www.olympic.org/china" class="external-link" target="_blank">🏆 Conheça o desempenho olímpico da China</a></p>
+        </section>
+
+        <hr class="section-divider">
+
+    </main>
+
+    <footer>
+        <div style="max-width: 800px; margin: 0 auto;">
+            <p style="font-size: 1.3rem; margin-bottom: 1.5rem; font-weight: 600;">Expedição Interdisciplinar: China</p>
+            <p>PUBLICAR APLICAÇÕES WEB</p>
+            <p style="margin: 1.5rem 0;">Desenvolvido por <strong>Pedro Henrique Palú Skora</strong></p>
+            
+            <div style="background: rgba(255,255,255,0.1); padding: 1.5rem; border-radius: 10px; margin: 2rem 0;">
+                <p class="credits" style="margin-bottom: 1rem;"><strong>🎯 Objetivo do Projeto:</strong> Integrar conhecimentos de 6 disciplinas diferentes em uma análise abrangente da China</p>
+                <p class="credits"><strong>🛠️ Tecnologias Utilizadas:</strong> HTML5, CSS3, JavaScript, GitHub Pages</p>
+                <p class="credits"><strong>📚 Disciplinas Incluídas:</strong> Geografia, História, Português, Matemática, Ciências, Artes, Educação Física, Inglês</p>
+            </div>
+            
+            <p class="credits">Todas as imagens são representações visuais para fins educacionais. Este projeto utiliza apenas recursos de domínio público e ilustrações originais.</p>
+            <p class="credits">Fontes de pesquisa: National Bureau of Statistics of China, UNESCO, World Bank, China Highlights, Ministry of Foreign Affairs of the People's Republic of China</p>
+        </div>
+    </footer>
+
+    <a href="#" class="back-to-top" id="backToTop" aria-label="Voltar ao topo">↑</a>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Botão "Voltar ao Topo"
+            const backToTopButton = document.getElementById('backToTop');
+            
+            window.addEventListener('scroll', () => {
+                if (window.pageYOffset > 300) {
+                    backToTopButton.classList.add('visible');
+                } else {
+                    backToTopButton.classList.remove('visible');
+                }
+            });
+            
+            backToTopButton.addEventListener('click', (e) => {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+            
+            // Animação de entrada das seções
+            const fadeElements = document.querySelectorAll('.fade-in');
+            
+            const fadeInObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            fadeElements.forEach(element => {
+                fadeInObserver.observe(element);
+            });
+            
+            // Navegação suave
+            document.querySelectorAll('nav a').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Efeito de digitação no hero
+            const heroText = document.querySelector('.hero p');
+            if (heroText) {
+                const text = heroText.textContent;
+                heroText.textContent = '';
+                let i = 0;
+                
+                function typeWriter() {
+                    if (i < text.length) {
+                        heroText.textContent += text.charAt(i);
+                        i++;
+                        setTimeout(typeWriter, 50);
+                    }
+                }
+                
+                setTimeout(typeWriter, 1000);
+            }
+        });
+    </script>
+</body>
+</html>
